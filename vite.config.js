@@ -1,7 +1,9 @@
 import { defineConfig } from 'vite'
 
 export default defineConfig({
-  base: '/SBTI/',
+  // base: '/SBTIYABI/',
+  base: './', 
+  publicDir: 'asset',
   build: {
     outDir: 'dist',
   },
