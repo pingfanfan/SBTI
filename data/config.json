@@ -1,37 +1,22 @@
 {
+  "dimensions": ["C", "F", "A", "L"],
+  "dimDefs": {
+    "C": { "name": "精力分配", "levels": { "L": "养生补觉", "M": "适度续命", "H": "咖啡灌溉" } },
+    "F": { "name": "甲方策略", "levels": { "L": "卑微顺从", "M": "见机行事", "H": "据理对线" } },
+    "A": { "name": "产出偏好", "levels": { "L": "搬砖工程", "M": "均衡输出", "H": "理想方案" } },
+    "L": { "name": "职业心态", "levels": { "L": "随时准备跑", "M": "静观其变", "H": "院长接班人" } }
+  },
   "scoring": {
-    "levelThresholds": {
-      "L": [
-        2,
-        3
-      ],
-      "M": [
-        4,
-        4
-      ],
-      "H": [
-        5,
-        6
-      ]
-    },
-    "levelNumeric": {
-      "L": 1,
-      "M": 2,
-      "H": 3
-    },
+    "levelThresholds": { "L": [0, 3], "M": [4, 5], "H": [6, 8] },
+    "levelNumeric": { "L": 1, "M": 2, "H": 3 },
     "maxDistance": 30,
     "fallbackThreshold": 60
   },
   "display": {
-    "title": "SBTI 人格测试",
-    "subtitle": "MBTI已经过时，SBTI来了。",
-    "author": "B站UP主@蛆肉儿串儿 原创",
-    "funNote": "本测试仅供娱乐，别拿它当诊断、面试、相亲、分手、招魂、算命或人生判决书。",
-    "funNoteSpecial": "本测试仅供娱乐。隐藏人格和傻乐兜底都属于作者故意埋的损招，请勿把它当成医学、心理学、相学、命理学或灵异学依据。"
-  },
-  "drinkGate": {
-    "questionId": "drink_gate_q1",
-    "triggerValue": 3,
-    "drunkTriggerValue": 2
+    "title": "DITI 设计院人格测试",
+    "subtitle": "专属设计院牛马的DITI来了。",
+    "author": "栗子油lio 原创",
+    "funNote": "本测试仅供设计院人娱乐解压，请勿当作职业诊断或转行依据。",
+    "funNoteSpecial": "本测试结果仅供娱乐，人生苦短，建议早点休息。"
   }
 }
